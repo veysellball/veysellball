@@ -107,12 +107,12 @@ The same Good Orders metric framework rebuilt as a Power BI semantic model (star
 </tr>
 </table>
 
-### Level 3 — Forecasting at Scale *(in progress)*
+### Level 3 — Forecasting at Scale
 
 <table>
 <tr>
 <td valign="top">
-<b><a href="https://github.com/veysellball/m5-forecasting-spark">M5 Forecasting at Scale — PySpark &amp; LightGBM</a></b> 🚧
+<b><a href="https://github.com/veysellball/m5-forecasting-spark">M5 Forecasting at Scale — PySpark &amp; LightGBM</a></b>
 <br><br>
 How much will each Walmart store sell over the next 28 days, and how sure are we? Across all 30,490 item-store series of M5 (≈59M rows), a leakage-free PySpark pipeline on Databricks, distributed per-series baselines (<code>applyInPandas</code> + StatsForecast), and LightGBM (Tweedie + quantile P10/P90) reduced <b>store-level Dollar-WAPE by 23–37%</b> vs. Seasonal Naive (<b>6.74% vs. 10.67%</b> on F2), achieving <b>4.51% all-stores WAPE</b> and <b>87.64% coverage</b> on 80% intervals. Tracked in MLflow, explained with SHAP, and guarded by pytest leakage tests in CI.
 <br><br>
