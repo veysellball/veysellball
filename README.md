@@ -114,11 +114,11 @@ The same Good Orders metric framework rebuilt as a Power BI semantic model (star
 <td valign="top">
 <b><a href="https://github.com/veysellball/m5-forecasting-spark">M5 Forecasting at Scale — PySpark &amp; LightGBM</a></b> 🚧
 <br><br>
-How much will each Walmart store sell over the next 28 days, and how sure are we? Forecasting all 30,490 item-store series of M5 (≈59M rows): a leakage-free feature pipeline in PySpark on Databricks, distributed per-series baselines (SeasonalNaive, AutoETS, Croston) trained with <code>applyInPandas</code> via StatsForecast, and a structured export pipeline (Delta Lake / Unity Catalog Volumes) for local LightGBM backtesting with rolling-origin splits and prediction intervals. A strict pytest suite in CI verifies feature causality and baseline schemas.
+How much will each Walmart store sell over the next 28 days, and how sure are we? Across all 30,490 item-store series of M5 (≈59M rows), a leakage-free PySpark pipeline on Databricks, distributed per-series baselines (<code>applyInPandas</code> + StatsForecast), and LightGBM (Tweedie + quantile P10/P90) reduced <b>store-level Dollar-WAPE by 23–37%</b> vs. Seasonal Naive (<b>6.74% vs. 10.67%</b> on F2), achieving <b>4.51% all-stores WAPE</b> and <b>87.64% coverage</b> on 80% intervals. Tracked in MLflow, explained with SHAP, and guarded by pytest leakage tests in CI.
 <br><br>
-<code>PySpark</code> <code>Databricks</code> <code>Delta Lake</code> <code>StatsForecast</code> <code>LightGBM</code> <code>pytest</code> <code>CI/CD</code>
+<code>PySpark</code> <code>Databricks</code> <code>LightGBM</code> <code>MLflow</code> <code>Optuna</code> <code>SHAP</code> <code>pytest</code> <code>CI/CD</code>
 <br><br>
-<a href="https://github.com/veysellball/m5-forecasting-spark">Repository →</a>
+<a href="https://github.com/veysellball/m5-forecasting-spark">Repository →</a> · <a href="https://github.com/veysellball/m5-forecasting-spark/blob/main/reports/forecast_report.md">Forecast report →</a>
 </td>
 </tr>
 </table>
@@ -138,6 +138,6 @@ Earlier work outside the data science series:
 
 ## Toolkit
 
-**Used in published projects:** Python · SQL (DuckDB) · pandas · NumPy · SciPy · statsmodels · DoWhy · Matplotlib · Streamlit · Power BI (DAX, Power Query, star schema, PBIP/TMDL) · Jupyter · Git
+**Used in published projects:** Python · PySpark · Databricks · SQL (DuckDB) · pandas · NumPy · SciPy · statsmodels · DoWhy · LightGBM · MLflow · Optuna · SHAP · Matplotlib · Streamlit · Power BI (DAX, Power Query, star schema, PBIP/TMDL) · pytest · GitHub Actions · Jupyter · Git
 
 <!-- TODO: add contact links (LinkedIn, email) -->
