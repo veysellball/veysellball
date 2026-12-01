@@ -111,6 +111,9 @@ The same Good Orders metric framework rebuilt as a Power BI semantic model (star
 
 <table>
 <tr>
+<td width="45%" valign="top">
+<a href="https://github.com/veysellball/m5-forecasting-spark"><img src="https://raw.githubusercontent.com/veysellball/m5-forecasting-spark/main/reports/08_error_decomposition.png" alt="M5 forecast error decomposition by demand class, horizon and aggregation level"></a>
+</td>
 <td valign="top">
 <b><a href="https://github.com/veysellball/m5-forecasting-spark">M5 Forecasting at Scale — PySpark &amp; LightGBM</a></b>
 <br><br>
@@ -140,4 +143,8 @@ Earlier work outside the data science series:
 
 **Used in published projects:** Python · PySpark · Databricks · SQL (DuckDB) · pandas · NumPy · SciPy · statsmodels · DoWhy · LightGBM · MLflow · Optuna · SHAP · Matplotlib · Streamlit · Power BI (DAX, Power Query, star schema, PBIP/TMDL) · pytest · GitHub Actions · Jupyter · Git
 
-<!-- TODO: add contact links (LinkedIn, email) -->
+---
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/veyselball) · [veyselballl3@gmail.com](mailto:veyselballl3@gmail.com)
