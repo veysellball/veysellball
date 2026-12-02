@@ -126,7 +126,28 @@ How much will each Walmart store sell over the next 28 days, and how sure are we
 </tr>
 </table>
 
-**Next:** an evaluated LLM analyst (text-to-SQL + RAG) → deployment with FastAPI, Docker and Airflow.
+### Level 4 — AI & LLM Systems (In Progress)
+
+<table>
+<tr>
+<td width="45%" valign="top">
+<b><a href="https://github.com/veysellball/Olist-ai-analyst">Olist AI Analyst — Evaluated Text-to-SQL &amp; RAG Assistant</a></b>
+<br><br>
+<i>🚧 In Progress</i>
+</td>
+<td valign="top">
+<b><a href="https://github.com/veysellball/Olist-ai-analyst">Olist AI Analyst — Evaluated Text-to-SQL &amp; RAG Assistant</a></b>
+<br><br>
+An LLM-powered AI analyst for Olist e-commerce data that writes and executes <b>read-only DuckDB SQL</b> using <b>RAG-retrieved metric definitions</b> (Chroma + BM25), strict guardrails, and an automated evaluation harness (gold SQL, LLM-as-judge, MLflow) to measure accuracy, cost, and reliability.
+<br><br>
+<code>Claude API</code> <code>DuckDB</code> <code>ChromaDB</code> <code>BM25</code> <code>MLflow</code> <code>Streamlit</code> <code>pytest</code>
+<br><br>
+<a href="https://github.com/veysellball/Olist-ai-analyst">Repository →</a>
+</td>
+</tr>
+</table>
+
+**Next:** deployment with FastAPI, Docker and Airflow.
 
 ---
 
