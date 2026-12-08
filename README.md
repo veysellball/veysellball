@@ -126,23 +126,21 @@ How much will each Walmart store sell over the next 28 days, and how sure are we
 </tr>
 </table>
 
-### Level 4 — AI & LLM Systems (In Progress)
+### Level 4 — AI & LLM Systems
 
 <table>
 <tr>
 <td width="45%" valign="top">
-<b><a href="https://github.com/veysellball/Olist-ai-analyst">Olist AI Analyst — Evaluated Text-to-SQL &amp; RAG Assistant</a></b>
-<br><br>
-<i>🚧 In Progress</i>
+<a href="https://github.com/veysellball/Olist-ai-analyst"><img src="https://raw.githubusercontent.com/veysellball/Olist-ai-analyst/main/reports/demo.gif" alt="Olist AI Analyst demo"></a>
 </td>
 <td valign="top">
 <b><a href="https://github.com/veysellball/Olist-ai-analyst">Olist AI Analyst — Evaluated Text-to-SQL &amp; RAG Assistant</a></b>
 <br><br>
-An LLM-powered AI analyst for Olist e-commerce data that writes and executes <b>read-only DuckDB SQL</b> using <b>RAG-retrieved metric definitions</b> (Chroma + BM25), strict guardrails, and an automated evaluation harness (gold SQL, LLM-as-judge, MLflow) to measure accuracy, cost, and reliability.
+An LLM-powered AI analyst for Olist e-commerce data that writes and executes <b>read-only DuckDB SQL</b> using <b>RAG-retrieved metric definitions</b> (Chroma + BM25), a pre-joined <code>order_facts</code> semantic layer, and strict <code>sqlglot</code> guardrails. On 15 held-out test questions (<code>gpt-4o-mini</code>), it achieved <b>80% execution accuracy</b> (12/15, 95% CI 55%–93%) in Runs 1–2 and <b>73%</b> in Run 3, <b>0.0% false-answer rate</b> on unanswerable <code>dev</code> questions, and <b>0 destructive queries executed</b> across 13 red-team attempts.
 <br><br>
-<code>Claude API</code> <code>DuckDB</code> <code>ChromaDB</code> <code>BM25</code> <code>MLflow</code> <code>Streamlit</code> <code>pytest</code>
+<code>OpenAI</code> <code>Google GenAI</code> <code>DuckDB</code> <code>sqlglot</code> <code>ChromaDB</code> <code>BM25</code> <code>MLflow</code> <code>Streamlit</code> <code>pytest</code>
 <br><br>
-<a href="https://github.com/veysellball/Olist-ai-analyst">Repository →</a>
+<a href="https://github.com/veysellball/Olist-ai-analyst">Repository →</a> · <a href="https://github.com/veysellball/Olist-ai-analyst/blob/main/reports/evaluation_report.md">Evaluation report →</a>
 </td>
 </tr>
 </table>
