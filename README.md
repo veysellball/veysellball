@@ -145,6 +145,23 @@ An LLM-powered AI analyst for Olist e-commerce data that writes and executes <b>
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="45%" valign="top">
+<img src="https://img.shields.io/badge/Status-In%20Progress-yellow" alt="Status: In Progress">
+</td>
+<td valign="top">
+<b><a href="https://github.com/veysellball/agentic-decision-system">Agentic Decision System — Multi-Agent LangGraph &amp; MCP (In Progress)</a></b>
+<br><br>
+Turning the single-loop AI Analyst into a <b>multi-agent investigation team</b> across Olist e-commerce and 59M-row Walmart M5 retail data. Exposes DuckDB, causal (AIPW), and forecasting tools behind <b>MCP servers</b>, orchestrated with <b>LangGraph</b>, gated by <b>human-in-the-loop approval</b>, and evaluated with 3-level evals, red-team CI, and paired statistical tests across architectures.
+<br><br>
+<code>LangGraph</code> <code>MCP</code> <code>OpenAI</code> <code>DuckDB</code> <code>Langfuse</code> <code>Pydantic</code> <code>pytest</code> <code>CI/CD</code>
+<br><br>
+<a href="https://github.com/veysellball/agentic-decision-system">Repository →</a>
+</td>
+</tr>
+</table>
+
 **Next:** deployment with FastAPI, Docker and Airflow.
 
 ---
