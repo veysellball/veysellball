@@ -1,14 +1,17 @@
-### Data Scientist | Experimentation, ML & AI | Software Engineering background
+### Data Scientist | Experimentation, ML & AI | Software Engineer
 
 > *I help companies make better decisions with data — and I can build the systems that make those decisions reliable.*
 
-My work starts from a business question and ends in a decision: a ship / don't-ship memo, a metric a team can steer by, a model tied to a business cost. The engineering side is how I make that work reproducible.
+My work starts from a business question and ends in a decision: a ship / don't-ship memo, a metric a team can steer by, a forecast judged in dollars, an AI assistant that is tested before anyone trusts it. The engineering side is how I make that work reproducible.
 
 **How I work**
 
 - **Decide the rule before opening the data.** Hypothesis, primary metric and ship threshold are written down first.
 - **Every finding carries its limitations.** If a number can't support a decision, the report says so.
 - **Audit my own definitions.** In the Olist project I found and corrected two of my own metric errors, and documented how large each one was.
+- **Evaluate AI systems like experiments.** Held-out test questions, confidence intervals and red-team attacks, not a few good-looking demos.
+
+**Currently:** building a multi-agent decision system (LangGraph + MCP) on top of my earlier projects. Open to Data Scientist and AI Engineer roles, and to MSc programs in Data Science & AI.
 
 ---
 
@@ -153,16 +156,19 @@ An LLM-powered AI analyst for Olist e-commerce data that writes and executes <b>
 <td valign="top">
 <b><a href="https://github.com/veysellball/agentic-decision-system">Agentic Decision System — Multi-Agent LangGraph &amp; MCP (In Progress)</a></b>
 <br><br>
-Turning the single-loop AI Analyst into a <b>multi-agent investigation team</b> across Olist e-commerce and 59M-row Walmart M5 retail data. Exposes DuckDB, causal (AIPW), and forecasting tools behind <b>MCP servers</b>, orchestrated with <b>LangGraph</b>, gated by <b>human-in-the-loop approval</b>, and evaluated with 3-level evals, red-team CI, and paired statistical tests across architectures.
+When is a team of agents worth it, and how would we know? Turning the single-loop AI Analyst into a <b>multi-agent system</b> that investigates a business question across Olist e-commerce and 59M-row Walmart M5 retail data, then drafts a decision memo a human approves.
 <br><br>
-<code>LangGraph</code> <code>MCP</code> <code>OpenAI</code> <code>DuckDB</code> <code>Langfuse</code> <code>Pydantic</code> <code>pytest</code> <code>CI/CD</code>
+<b>Done so far:</b> a 45-task investigation eval set where each gold answer is tied to the query that produces it, and an evaluation plan fixed <b>before any model output</b> (success metric, adoption rule and power analysis), plus guardrailed SQL and Olist metric tools with tests.<br>
+<b>Next:</b> MCP servers, LangGraph architectures compared like experiment variants (paired bootstrap), human-in-the-loop approval, red-team CI.
 <br><br>
-<a href="https://github.com/veysellball/agentic-decision-system">Repository →</a>
+<code>LangGraph</code> <code>MCP</code> <code>DuckDB</code> <code>sqlglot</code> <code>Pydantic</code> <code>pytest</code>
+<br><br>
+<a href="https://github.com/veysellball/agentic-decision-system">Repository →</a> · <a href="https://github.com/veysellball/agentic-decision-system/blob/main/reports/eval_plan.md">Evaluation plan →</a>
 </td>
 </tr>
 </table>
 
-**Next:** deployment with FastAPI, Docker and Airflow.
+**After that:** the same system shipped as a product: a FastAPI service, a Docker Compose stack with Postgres, and a scheduled Airflow pipeline.
 
 ---
 
@@ -170,14 +176,24 @@ Turning the single-loop AI Analyst into a <b>multi-agent investigation team</b> 
 
 Earlier work outside the data science series:
 
-- **[Stress & Fatigue Detector](https://github.com/veysellball/Human-Computer-Interaction-Stress-Fatigue-Detector)**: collects keyboard, mouse and active-window telemetry in real time and uses machine learning to detect stress and fatigue.
-- **[BlogIntern](https://github.com/veysellball/BlogIntern)**: .NET Core backend.
+- **[Stress & Fatigue Detector](https://github.com/veysellball/Human-Computer-Interaction-Stress-Fatigue-Detector)**: a FastAPI service that turns keyboard, mouse and active-window telemetry into 47 features and predicts stress and fatigue in real time. Each user gets a personal Random Forest that retrains from their own feedback. Fatigue reaches 0.78 balanced accuracy on a 2-user pilot; the README states what that number can and cannot show.
+- **[BlogIntern](https://github.com/veysellball/BlogIntern)**: an ASP.NET Core 8 REST API from a backend internship, with JWT access/refresh token rotation, role-based authorization, Redis caching, Serilog logging, and Docker and Kubernetes manifests.
 
 ---
 
 ## Toolkit
 
-**Used in published projects:** Python · PySpark · Databricks · SQL (DuckDB) · pandas · NumPy · SciPy · statsmodels · DoWhy · LightGBM · MLflow · Optuna · SHAP · Matplotlib · Streamlit · Power BI (DAX, Power Query, star schema, PBIP/TMDL) · pytest · GitHub Actions · Jupyter · Git
+Only tools used in a published project are listed here.
+
+| Area | Tools |
+|---|---|
+| Data & SQL | Python · SQL (DuckDB) · pandas · NumPy |
+| Statistics & causal inference | SciPy · statsmodels · DoWhy · A/B testing · power analysis · bootstrap |
+| Machine learning & forecasting | LightGBM · StatsForecast · Optuna · SHAP |
+| Big data & MLOps | PySpark · Databricks · MLflow |
+| LLM & AI | OpenAI API · Google GenAI · RAG (ChromaDB + BM25) · Text-to-SQL · sqlglot guardrails · LLM evaluation |
+| BI & visualization | Power BI (DAX, Power Query, star schema, PBIP/TMDL) · Streamlit · Matplotlib |
+| Engineering | pytest · GitHub Actions · Git · Jupyter |
 
 ---
 
